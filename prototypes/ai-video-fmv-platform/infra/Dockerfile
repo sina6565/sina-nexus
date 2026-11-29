@@ -5,4 +5,4 @@ RUN npm install
 COPY . .
 RUN npm run build
 EXPOSE 8787
-CMD ["node", "dist/apps/api/src/server.js"]
+CMD ["node", "dist/api/apps/api/src/server.js"]
