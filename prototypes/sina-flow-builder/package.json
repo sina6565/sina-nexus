@@ -1,0 +1,11 @@
+{
+  "name": "@sina-nexus/flow-builder",
+  "private": true,
+  "version": "0.1.0",
+  "description": "SINA NEXUS research scaffold for a vendor-independent AI visual workflow builder",
+  "packageManager": "pnpm@10.0.0",
+  "scripts": {
+    "typecheck": "echo \"TODO: configure TypeScript workspace\"",
+    "test": "echo \"TODO: configure tests\""
+  }
+}
